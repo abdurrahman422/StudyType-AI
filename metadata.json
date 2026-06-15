@@ -1,0 +1,6 @@
+{
+  "name": "StudyType AI",
+  "description": "Smart typing practice and AI study companion. Upload study PDFs or notes, extract key concepts, formulas, flashcards, and quizzes, and improve your learning and typing precision in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
